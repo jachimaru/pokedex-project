@@ -108,7 +108,7 @@ async function showResult() {
             typeText.appendChild(slash);
             typeText.appendChild(type2Text);
         }
-        typeText.style.background = '#000';
+        typeText.style.background = '#161C25';
         typeText.style.border = '#87a7b6 5px solid';
         typeText.style.borderRadius = '10px';
         typeText.style.padding = '5px';
